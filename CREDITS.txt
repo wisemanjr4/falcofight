@@ -1,0 +1,7 @@
+FalcoFight
+
+企画・制作: wisemanjr4
+BGM: 魔王魂(森田交一) https://maou.audio/  「夕日の沈む丘へ」「太陽の覇者」「Desert journey」「猛る魔獣」「THE FINAL」「ネオ・ユートピア」「desperado」「鋼鉄の決戦場」「NECRO SACRIFICE」
+SE・戦闘ボイス: 効果音ラボ https://soundeffect-lab.info/
+アナウンス: Kenney "Voiceover Pack: Fighter" (CC0)
+書体: Dela Gothic One (SIL Open Font License 1.1)
