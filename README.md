@@ -4,6 +4,8 @@
 
 **遊ぶ → https://wisemanjr4.github.io/falcofight/**
 
+500KB版(1ファイル、BGMは短いループ) → https://wisemanjr4.github.io/falcofight/500kb.html
+
 PCのブラウザ(Chrome / Edge 推奨)とキーボード、またはゲームパッドで遊べます。
 
 | | 1P | 2P | パッド |
