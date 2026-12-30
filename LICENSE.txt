@@ -1,0 +1,35 @@
+FalcoFight 利用条件
+Copyright (c) 2026 wisemanjr4. All rights reserved.
+
+FalcoFight(プログラム、キャラクター、3Dモデル、ステージ、モーション、画像、文章、名称とロゴ。
+以下「本ゲーム」)の著作権は wisemanjr4 にあります。
+
+できること
+・公式の配布元(https://wisemanjr4.github.io/falcofight/ と wisemanjr4 が配るファイル)から
+  入手した本ゲームを、個人で遊ぶこと。
+
+次のことを禁じます(有償・無償、一部・全部、手段を問いません)
+・二次利用: 本ゲームのコード、モデル、モーション、画像などを、ほかの作品やサービスに使うこと。
+・再配布: 本ゲームを別の場所へ転載、アップロード、同梱、販売、貸与すること。
+・改変: 本ゲームを書き換えること、書き換えたものを公開すること。
+・著作権表示を消すこと、隠すこと、自作と偽ること。
+
+上の範囲を超えて使いたいときは、事前に wisemanjr4 の許可を得てください。
+
+本ゲームは現状のまま提供します。使ったことで生じた損害について、作者は責任を負いません。
+
+第三者の素材
+CREDITS.txt に書かれた音楽、効果音、音声、書体、モーションキャプチャーデータ、Electron / Chromium などは、
+それぞれの権利者のもので、それぞれの利用条件に従います。この文書はそれらの条件を変えるものではありません。
+
+----------------------------------------------------------------------
+FalcoFight License
+Copyright (c) 2026 wisemanjr4. All rights reserved.
+
+You may play copies of FalcoFight obtained from the official source for personal use.
+You may not, in whole or in part, for free or for money: reuse its code, models, motions, images or
+other parts in another work or service; redistribute, re-upload, bundle, sell or lend it; modify it or
+publish a modified version; or remove or hide this copyright notice. Ask wisemanjr4 for permission
+before doing anything beyond this.
+The game is provided "as is", without warranty of any kind.
+Third-party material listed in CREDITS.txt stays under its own licence, which this document does not change.

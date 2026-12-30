@@ -1,6 +1,6 @@
 # FalcoFight
 
-ローポリ3D格闘ゲーム。10人・10ステージ。
+ローポリ3D格闘ゲーム。12人・11ステージ。
 
 **遊ぶ → https://wisemanjr4.github.io/falcofight/**
 
@@ -14,5 +14,7 @@ PCのブラウザ(Chrome / Edge 推奨)とキーボード、またはゲーム�
 | パンチ / キック / ガード / 避け | J / K / L / Space | `;` / `:` / `]` / `.` | X / Y / A / B |
 | 投げ / P+K / K+G | O / U / I | `/` / `＼` / `:`+`]` | LB / RB / RT |
 | 必殺技 | M | `@` | LT |
+
+© 2026 wisemanjr4. All rights reserved. 二次利用・再配布・改変を禁じます。条件は [LICENSE.txt](LICENSE.txt)。
 
 素材のクレジットは [CREDITS.txt](CREDITS.txt)。音声データはこのゲームのためのもので、取り出しての利用・再配布はできません。
